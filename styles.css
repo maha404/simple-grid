@@ -1,0 +1,42 @@
+body {
+    margin: 0
+}
+
+.page-header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.grid-container {
+    min-block-size: 100vb;
+    display: grid;
+    
+    @media (width > 860px) {
+        grid-template-columns: 200px 1fr 200px;
+    }
+}
+
+.sidebar {
+    background-color: lightcoral;
+    padding: 10px;
+}
+
+.main-info {
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+.events {
+    background-color: lightgoldenrodyellow;
+    padding: 10px;
+}
+
+footer {
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+}
